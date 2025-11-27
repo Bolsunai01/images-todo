@@ -1,0 +1,14 @@
+* {
+  margin: 5px;
+  padding: 5px;
+  box-sizing: border-box;
+  text-align: center;
+}
+
+input {
+  outline: none;
+}
+
+ul {
+  list-style: none;
+}
